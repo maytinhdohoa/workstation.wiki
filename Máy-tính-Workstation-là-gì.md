@@ -1,13 +1,13 @@
 [Workstation](https://hoanghapc.vn/pc-workstation) là một pc dành để chạy các ứng dụng kỹ thuật và khoa học (làm đồ họa, chỉnh sửa video, mô phỏng bản vẽ 3D…)
 Các máy trạm cung cấp hiệu năng cao hơn máy tính để bàn thông thường, đặc biệt là CPU, card đồ họa, bộ nhớ và khả năng xử lý đa nhiệm. 
 
-**Máy trạm workstation có gì khác với desktop thông thường?**
+## **Máy trạm workstation có gì khác với desktop thông thường?**
 
-**Cấu hình và hiệu năng:**
+### **Cấu hình và hiệu năng:**
 
 Những ứng dụng xử lý đồ họa phức tạp như mô phỏng 3D, ảnh động… đều được máy trạm xử lý vô cùng nhanh chóng, điều mà những PC thông thường khó làm được.  
 
-**Cấu hình Máy trạm workstation**
+### **Xây dựng Cấu hình Máy trạm workstation**
 
 **Bộ vi xử lý – CPU**
 
